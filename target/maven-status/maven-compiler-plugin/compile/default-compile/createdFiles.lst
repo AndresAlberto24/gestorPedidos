@@ -1,1 +1,9 @@
 com\mycompany\gestorpedidos\GestorPedidos.class
+com\mycompany\gestorpedidos\PedidoService.class
+com\mycompany\gestorpedidos\TipoCliente.class
+com\mycompany\gestorpedidos\CalculadoraPedido.class
+com\mycompany\gestorpedidos\ValidadorCliente.class
+com\mycompany\gestorpedidos\PedidoRepository.class
+com\mycompany\gestorpedidos\ConexionBD.class
+com\mycompany\gestorpedidos\EmailService.class
+com\mycompany\gestorpedidos\FacturaService.class

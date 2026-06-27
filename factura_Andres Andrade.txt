@@ -1,8 +1,8 @@
 FACTURA
 Cliente: Andres Andrade
-Laptop x1 = $1000.0
-Mouse x2 = $50.0
-Subtotal: $1050.0
-Descuento: $210.0
-Impuesto: $100.8
-TOTAL: $940.8
+Laptop x1 = $3000.0
+Mouse x2 = $200.0
+Subtotal: 3200.0
+Descuento: 640.0
+Impuesto: 307.2
+TOTAL: 2867.2
